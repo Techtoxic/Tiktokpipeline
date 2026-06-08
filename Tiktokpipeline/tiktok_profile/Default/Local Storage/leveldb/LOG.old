@@ -1,0 +1,9 @@
+2026/06/08-17:45:32.688 26b4 Reusing MANIFEST C:\Users\RDP\Desktop\Fb\tiktok_profile\Default\Local Storage\leveldb/MANIFEST-000001
+2026/06/08-17:45:32.708 26b4 Recovering log #3
+2026/06/08-17:45:32.714 26b4 Reusing old log C:\Users\RDP\Desktop\Fb\tiktok_profile\Default\Local Storage\leveldb/000003.log 
+2026/06/08-17:46:32.719 32bc Level-0 table #5: started
+2026/06/08-17:46:32.732 32bc Level-0 table #5: 85813 bytes OK
+2026/06/08-17:46:32.739 32bc Delete type=0 #3
+2026/06/08-17:50:37.857 32bc Level-0 table #7: started
+2026/06/08-17:50:37.868 32bc Level-0 table #7: 148785 bytes OK
+2026/06/08-17:50:37.874 32bc Delete type=0 #4
